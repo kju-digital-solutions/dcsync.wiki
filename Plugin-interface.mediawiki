@@ -1,4 +1,4 @@
-==Methods==
+=Methods=
 ===getLastSync===
 <code>Syntax: getLastSync( resultCallback )</code>
 
@@ -168,7 +168,7 @@ retrieves list of documents for a given path with filter options
 |}
 
 
-==Events==
+=Events=
 
 ===onSyncCompleted===
 This event is called whenever a sync has fully completed.
