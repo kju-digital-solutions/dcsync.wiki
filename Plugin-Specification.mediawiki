@@ -1,4 +1,7 @@
-==DC Sync plugin functionality==
+Table of Contents
+1. [[Datacolector API]]
+2. [[Plugin Interface]]
+3. [[References | References, Additional Information]]
 
 A phonegap plugin is to be implemented for Android and iOS Apps, which provides a database for local storage with  content sync features via REST.
 
