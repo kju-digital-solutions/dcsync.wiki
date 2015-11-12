@@ -22,6 +22,8 @@ The plugin interface is described [[Plugin interface|here]]
 
 ===Specialities===
 
+Minimum OS requirements are iOS 7 and Android KitKat (4.4)
+
 Upon first creation of the local datastructure, a random unique Device ID (called "duid")  shall be generated and stored persistently for later usage.
 This should happen in the plugins initialize function.
 
