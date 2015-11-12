@@ -1,14 +1,14 @@
 ===function getLastSync===
-<code>Syntax: getLastSync( callback )</code>
+<code>Syntax: getLastSync( resultCallback )</code>
 
-calls callback with <nowiki><</nowiki>date<nowiki>></nowiki> of last sync
+calls resultCallback with <nowiki><</nowiki>date<nowiki>></nowiki> of last sync
 
 ===function getDocumentCount===
-<code>Syntax: getDocumentCount(String <font color="#6A3E3E">path, callback</font>)</code>
+<code>Syntax: getDocumentCount(String <font color="#6A3E3E">path, resultCallback </font>)</code>
 
 retrieves the number of documents in a given path
 
-calls callback with <nowiki>{</nowiki> count: <nowiki><</nowiki>int<nowiki>></nowiki>, unsynced: <nowiki><</nowiki>int<nowiki>></nowiki> <nowiki>}</nowiki>
+calls resultCallback  with <nowiki>{</nowiki> count: <nowiki><</nowiki>int<nowiki>></nowiki>, unsynced: <nowiki><</nowiki>int<nowiki>></nowiki> <nowiki>}</nowiki>
 
 {|border="0" cellspacing="2" width="100%"
 |count
@@ -21,16 +21,16 @@ calls callback with <nowiki>{</nowiki> count: <nowiki><</nowiki>int<nowiki>></no
 |}
 
 ===function newDocument===
-<code>Syntax: newDocument( callback )</code>
+<code>Syntax: newDocument( resultCallback )</code>
 
 <font color="#7F0055">'''returns a new unique (random) Content Id (cid) in the following format:'''</font>
 
 <font color="#808080">E621E1F8-C36C-495A-93FC-0C247A3E6E5F</font><font color="#414141">.</font>
 
-calls callback with <nowiki><</nowiki>string<nowiki>></nowiki> cid
+calls resultCallback with <nowiki><</nowiki>string<nowiki>></nowiki> cid
 
 ===function saveDocument===
-<code>Syntax: saveDocument (cid, path, document, files, upload, callback )</code>
+<code>Syntax: saveDocument (cid, path, document, files, upload, resultCallback )</code>
 
 Saves a document to local storage,<br>creates  a new document or overwrites an existing one (depending on whether cid was obtained with newDocument or searchDocuments()
 
@@ -55,8 +55,8 @@ Saves a document to local storage,<br>creates  a new document or overwrites an e
 |<nowiki><</nowiki>bool<nowiki>></nowiki> true, if Document/Files shall be uploaded
 
 |-
-|callback 
-|<nowiki><</nowiki>function()<nowiki>></nowiki> callback when saved
+|resultCallback 
+|<nowiki><</nowiki>function()<nowiki>></nowiki> cllback when saved
 
 |}
 
@@ -70,7 +70,7 @@ Saves a document to local storage,<br>creates  a new document or overwrites an e
 triggers a sync
 
 ===function initialize===
-<code>Syntax: initialize( options, callback )</code>
+<code>Syntax: initialize( options, resultCallback )</code>
 
 Options has the following fields:
 
