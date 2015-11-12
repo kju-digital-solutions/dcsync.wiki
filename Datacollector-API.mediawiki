@@ -119,8 +119,12 @@ It is long-living and shall be stored locally, but secure
 
 Sync returns a GZipped File with the following structure:
 
-sync.json<br>documents.json<br>files <br>
-sync.json Format:
+*sync.json
+*documents.json
+*files 
+
+
+====sync.json Format====
 
 {|border="0" cellspacing="2" width="100%"
 |upsync_error
@@ -136,7 +140,7 @@ sync.json Format:
 
 |}
 
-documents.json Format:
+====documents.json Format====
 
 This file contains a JSON array of type [[DCDocument]] like this:
 
@@ -154,7 +158,7 @@ This file contains a JSON array of type [[DCDocument]] like this:
 </code>
 
 
-files
+====files====
 
 files is a folder in the sync GZip containing all down-synced Folders and Files.
 
