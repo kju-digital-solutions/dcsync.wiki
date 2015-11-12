@@ -1,5 +1,4 @@
-==Datacollector - API:==
-====Get Access Token<br>====
+====Get Access Token====
 
 {|border="2" cellspacing="0" cellpadding="4" width="100%"
 |bgcolor = "#000000"|'''Url:'''
