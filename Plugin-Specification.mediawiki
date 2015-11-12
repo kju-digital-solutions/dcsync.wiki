@@ -23,6 +23,7 @@ The plugin interface is described [[Plugin interface|here]]
 ===Specialities===
 
 Upon first creation of the local datastructure, a random unique Device ID (called "duid")  shall be generated and stored persistently for later usage.
+This should happen in the plugins initialize function.
 
 The last sync parameters must be stored locally to repeat and schedule a sync.<br>After a successful sync, the sync timestamp returned shall be stored along with the sync parameters.
 
@@ -31,8 +32,13 @@ Documents, Files and databases are stored in
 *in the folder returned by getExternalFilesDir() with fallback to getFilesDir() on Android
 
 
+
+The merge process during syncinc happens like that:
+For documents:
+*all documents, that are marked to be synced ( created or changed with saveDocument with upload:true) and have not been synced yet or have modifications after the last sync are uploaded during sync including attached files.
+*all documents that have been downloaded from sync are stored with their whole Metadata  
+
 ===Licenses===
 The project will be open source using the Apache License 2.0.
 
 If other open source projects are used, the licenses must be reviewed together with kju.
-
