@@ -1,9 +1,10 @@
-===function getLastSync===
+==Methods==
+===getLastSync===
 <code>Syntax: getLastSync( resultCallback )</code>
 
 calls resultCallback with <nowiki><</nowiki>date<nowiki>></nowiki> of last sync
 
-===function getDocumentCount===
+===getDocumentCount===
 <code>Syntax: getDocumentCount(String path, resultCallback)</code>
 
 retrieves the number of documents in a given path
@@ -20,12 +21,12 @@ calls resultCallback  with <nowiki>{</nowiki> count: <nowiki><</nowiki>int<nowik
 
 |}
 
-===function getContentRootUri===
+===getContentRootUri===
 <code>Syntax: getContentRootUri( resultCallback )</code>
 
 calls resultCallback with <nowiki><</nowiki>string<nowiki>></nowiki> of a file url to the Synced File root folder including a trailing slash
 
-===function newDocumentCid===
+===newDocumentCid===
 <code>Syntax: newDocumentCid( resultCallback )</code>
 
 returns a new unique (random) Content Id (cid) in the following format:
@@ -34,7 +35,7 @@ returns a new unique (random) Content Id (cid) in the following format:
 
 calls resultCallback with <nowiki><</nowiki>string<nowiki>></nowiki> cid
 
-===function saveDocument===
+===saveDocument===
 <code>Syntax: saveDocument (cid, path, document, files, upload, resultCallback )</code>
 
 Saves a document to local storage,<br>creates  a new document or overwrites an existing one (depending on cid )
@@ -68,7 +69,7 @@ Saves a document to local storage,<br>creates  a new document or overwrites an e
 Note that this function does not automatically trigger a upload/sync.
 
 
-===function deleteDocument===
+===deleteDocument===
 <code>Syntax: deleteDocument(cid, resultCallback )</code>
 
 Marks a document as deleted
@@ -84,12 +85,12 @@ Marks a document as deleted
 
 |}
 
-===function performSync===
+===performSync===
 <code>Syntax: performSync()</code>
 
 triggers a sync
 
-===function setSyncOptions ===
+===setSyncOptions ===
 <code>Syntax: setSyncOptions( options, resultCallback )</code>
 
 Options has the following fields:
@@ -166,7 +167,8 @@ retrieves list of documents for a given path with filter options
 
 |}
 
-===event onSyncCompleted===
+==Events==
+===onSyncCompleted===
 This event is called whenever a sync has fully completed.
 
 <code>Syntax: onSyncCompleted(changes, schedule_triggered)</code>
@@ -197,7 +199,7 @@ This event is called whenever a sync has fully completed.
 
 |}
 
-===event onSyncFailed===
+===onSyncFailed===
 This event is called whenever a sync has fully completed.
 
 <code>Syntax: onSyncFailed (errornumber, error)</code>
@@ -213,7 +215,7 @@ This event is called whenever a sync has fully completed.
 |}
 
 
-===event onSyncProgress===
+===onSyncProgress===
 This event is called whenever a sync has fully completed.
 
 <code>Syntax: onSyncProgress (progress)</code>
@@ -226,7 +228,7 @@ This event is called whenever a sync has fully completed.
 |<nowiki><</nowiki>string<nowiki>></nowiki> name of current action ( one of "download", "unpack", "file copy", "update documents" )
 |}
 
-===event onLoginRequired===
+===onLoginRequired===
 <code>Syntax: onLoginRequired() </code>
 
 Callback to provide the sync module with credentials, if no valid access token is present.
