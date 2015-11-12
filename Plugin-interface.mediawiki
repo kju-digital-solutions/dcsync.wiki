@@ -4,7 +4,7 @@
 calls callback with <nowiki><</nowiki>date<nowiki>></nowiki> of last sync
 
 ===function getDocumentCount===
-Syntax: getDocumentCount(String <font color="#6A3E3E">path, callback</font>)
+<code>Syntax: getDocumentCount(String <font color="#6A3E3E">path, callback</font>)</code>
 
 retrieves the number of documents in a given path
 
@@ -21,7 +21,7 @@ calls callback with <nowiki>{</nowiki> count: <nowiki><</nowiki>int<nowiki>></no
 |}
 
 ===function newDocument===
-Syntax: newDocument( callback )
+<code>Syntax: newDocument( callback )</code>
 
 <font color="#7F0055">'''returns a new unique (random) Content Id (cid) in the following format:'''</font>
 
@@ -30,7 +30,7 @@ Syntax: newDocument( callback )
 calls callback with <nowiki><</nowiki>string<nowiki>></nowiki> cid
 
 ===function saveDocument===
-Syntax: saveDocument (cid, path, document, files, upload, callback )
+<code>Syntax: saveDocument (cid, path, document, files, upload, callback )</code>
 
 Saves a document to local storage,<br>creates  a new document or overwrites an existing one (depending on whether cid was obtained with newDocument or searchDocuments()
 
@@ -65,12 +65,12 @@ Saves a document to local storage,<br>creates  a new document or overwrites an e
 </font>
 
 ===function performSync===
-Syntax: performSync()
+<code>Syntax: performSync()</code>
 
 triggers a sync
 
 ===function initialize===
-Syntax: initialize( options, callback )
+<code>Syntax: initialize( options, callback )</code>
 
 Options has the following fields:
 
@@ -105,7 +105,7 @@ onLoginRequired() : <nowiki>{</nowiki>username, password<nowiki>}</nowiki>
 Callback to provide the sync module with credentials, if no  valid access token is present.
 
 ===function searchDocuments===
-Syntax: searchDocuments (path, options, callback)
+<code>Syntax: searchDocuments (path, options, callback)</code>
 
 retrieves list of documents for a given path with filter options
 
@@ -143,7 +143,7 @@ retrieves list of documents for a given path with filter options
 ===event onSyncCompleted===
 This event is called whenever a sync has fully completed.
 
-Syntax: onSyncCompleted(changes, schedule_triggered)
+<code>Syntax: onSyncCompleted(changes, schedule_triggered)</code>
 
 {|border="0" cellspacing="2" width="100%"
 |changes
@@ -174,7 +174,7 @@ Syntax: onSyncCompleted(changes, schedule_triggered)
 ===event onSyncFailed===
 This event is called whenever a sync has fully completed.
 
-Syntax: onSyncFailed (errornumber, error)
+<code>Syntax: onSyncFailed (errornumber, error)</code>
 
 {|border="0" cellspacing="2" width="100%"
 |errornumber
