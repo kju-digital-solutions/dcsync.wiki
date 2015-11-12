@@ -1,10 +1,11 @@
-Table of Contents
+==Table of Contents==
 
 # [[Datacollector API]]
 # [[Plugin Interface]]
 # [[References | References, Additional Information]]
 
 
+==Plugin Specification==
 
 
 A phonegap plugin is to be implemented for Android and iOS Apps, which provides a database for local storage with  content sync features via REST.
