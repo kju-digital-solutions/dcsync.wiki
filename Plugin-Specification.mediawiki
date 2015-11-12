@@ -19,7 +19,7 @@ The plugin shall make use of a local database / storage like SQLite or lightweig
 
 ===Specialities===
 
-Upon first creation of the local datastructure, a random unique Device ID (called "duid")  shall be defined and stored persistently for later usage.
+Upon first creation of the local datastructure, a random unique Device ID (called "duid")  shall be generated and stored persistently for later usage.
 
 The last sync parameters must be stored locally to repeat and schedule a sync.<br>After a successful sync, the sync timestamp returned shall be stored along with the sync parameters.
 
