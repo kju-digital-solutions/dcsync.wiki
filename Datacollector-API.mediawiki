@@ -145,15 +145,7 @@ Sync returns a GZipped File with the following structure:
 This file contains a JSON array of type [[DCDocument]] like this:
 
 <code>
-{<br>[<br>{<</nowiki>DCDocument<nowiki>>},
-
-{<</nowiki>DCDocument<nowiki>>},
-
-…
-
-]
-
-}
+{ [ {<<DCDocument>>},  {<<DCDocument>>}, … ] }
 
 </code>
 
