@@ -140,11 +140,8 @@ documents.json Format:
 
 This file contains a JSON array of type DCDocument like this:
 
-<code>{
-
-[
-
-{<</nowiki>DCDocument<nowiki>>},
+<code>
+{<br/>[<br/>{<</nowiki>DCDocument<nowiki>>},
 
 {<</nowiki>DCDocument<nowiki>>},
 
