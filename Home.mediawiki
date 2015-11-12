@@ -4,7 +4,7 @@ A phonegap plugin is to be implemented for Android and iOS Apps, which provides 
 
 The plugin shall be implemented as a phonegap/cordova plugin and it has to be published via [https://www.npmjs.com/ npm] (node.js package manager). (See [https://cordova.apache.org/docs/en/4.0.0/plugin_ref/plugman.html plugman] for details).
 
-The backend ("Datacollector") provides an interface (see "Datacollector api") to authenticate and sync bidirectionally. It uses JSON  content documents along with metadata such as id, timestamps, etc.  This data scturcture is called DCDocument (see below)
+The backend ("Datacollector") provides an interface ([[Datacollector_API Datacollector api]]) to authenticate and sync bidirectionally. It uses JSON  content documents along with metadata such as id, timestamps, etc.  This data scturcture is called [[DCDocument]]
 
 The plugin shall make use of a local database / storage like SQLite or lightweight document database/storage.
 
