@@ -23,7 +23,9 @@ Upon first creation of the local datastructure, a random unique Device ID (calle
 
 The last sync parameters must be stored locally to repeat and schedule a sync.<br>After a successful sync, the sync timestamp returned shall be stored along with the sync parameters.
 
-Document, Files and databases are stored in documents folder (/var/mobile/Applications/<UUID>/Documents) on iOS and the location returned by getExternalFilesDir() with fallback to getFilesDir() on Android
+Documents, Files and databases are stored in 
+*documents folder (/var/mobile/Applications/<UUID>/Documents) on iOS and 
+*in the folder returned by getExternalFilesDir() with fallback to getFilesDir() on Android
 
 <br>
 
