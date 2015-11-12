@@ -76,7 +76,7 @@ Options has the following fields:
 
 {|border="0" cellspacing="2" width="100%"
 |url 
-|<nowiki><</nowiki>string<nowiki>></nowiki> Base Url of DataCollector API <br>(f.ex: [https://media.kju.at/DC2 https://media.kju.at/DC2] )
+|<nowiki><</nowiki>string<nowiki>></nowiki> Base Url of DataCollector API <br>(f.ex: [https://datacollector.kju.com/DC2 https://datacollector.kju.com/DC2] )
 
 |-
 |locale
