@@ -10,4 +10,3 @@
 
 [http://cordova.apache.org/docs/en/5.4.0/guide/hybrid/plugins/index.html Developing Cordova Plugins] 
 
-[[Kategorie:uncategorized]]
