@@ -139,20 +139,15 @@ sync.json Format:
 documents.json Format:
 
 This file contains a JSON array of type DCDocument like this:
-
-<nowiki>{</nowiki>
-
-<nowiki>[</nowiki>
-
-<nowiki>{<</nowiki>DCDocument<nowiki>>}</nowiki>,
-
-<nowiki>{<</nowiki>DCDocument<nowiki>>}</nowiki>,
-
+{{#json:
+{
+[
+{<</nowiki>DCDocument<nowiki>>},
+{<</nowiki>DCDocument<nowiki>>},
 …
-
-<nowiki>]</nowiki>
-
-<nowiki>}</nowiki>
+]
+}
+}}
 
 A DCDocument has the following fields:
 
