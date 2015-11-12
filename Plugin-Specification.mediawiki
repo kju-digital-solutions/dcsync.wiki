@@ -1,10 +1,8 @@
 Table of Contents
 
-1. [[Datacollector API]]
-
-2. [[Plugin Interface]]
-
-3. [[References | References, Additional Information]]
+# [[Datacollector API]]
+# [[Plugin Interface]]
+# [[References | References, Additional Information]]
 
 
 
