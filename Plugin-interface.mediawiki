@@ -20,6 +20,11 @@ calls resultCallback  with <nowiki>{</nowiki> count: <nowiki><</nowiki>int<nowik
 
 |}
 
+===function getContentRootUri===
+<code>Syntax: getContentRootUri( resultCallback )</code>
+
+calls resultCallback with <nowiki><</nowiki>string<nowiki>></nowiki> of a file url to the Synced File root folder including a trailing slash
+
 ===function newDocumentCid===
 <code>Syntax: newDocumentCid( resultCallback )</code>
 
