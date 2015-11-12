@@ -108,11 +108,11 @@ Options has the following fields:
 
 |-
 |username
-|<nowiki><</nowiki>string<nowiki>></nowiki> username to authenticate Sanc calls
+|<nowiki><</nowiki>string<nowiki>></nowiki> username to authenticate Sync calls
 
 |-
 |password
-|<nowiki><</nowiki>string<nowiki>></nowiki>  password to authenticate Sanc calls
+|<nowiki><</nowiki>string<nowiki>></nowiki>  password to authenticate Sync calls
 
 |-
 |insistOnBackground
@@ -128,6 +128,7 @@ Whenever documents / files in the specified paths change during sync, they will 
 
 Permissions shall be checked and requested, as necessary.
 
+If credentials are not supplied in options or are not valid, the event onLoginRequired() will be fired expecting credentials to be returned.
 
 ===function searchDocuments===
 <code>Syntax: searchDocuments (path, options, callback)</code>
