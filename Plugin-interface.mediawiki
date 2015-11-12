@@ -1,5 +1,5 @@
 ===function getLastSync===
-Syntax: getLastSync( callback )
+<code>Syntax: getLastSync( callback )</code>
 
 calls callback with <nowiki><</nowiki>date<nowiki>></nowiki> of last sync
 
