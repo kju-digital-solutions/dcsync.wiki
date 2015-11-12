@@ -131,7 +131,7 @@ Permissions shall be checked and requested, as necessary.
 
 If credentials are not supplied in options or are not valid, the event onLoginRequired() will be fired expecting credentials to be returned.
 
-===function searchDocuments===
+===searchDocuments===
 <code>Syntax: searchDocuments (path, options, callback)</code>
 
 retrieves list of documents for a given path with filter options
@@ -167,7 +167,9 @@ retrieves list of documents for a given path with filter options
 
 |}
 
+
 ==Events==
+
 ===onSyncCompleted===
 This event is called whenever a sync has fully completed.
 
