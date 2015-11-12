@@ -194,8 +194,8 @@ This event is called whenever a sync has fully completed.
 
 {|border="0" cellspacing="2" width="100%"
 |progress.percentage
-|<nowiki><</nowiki>percentage<nowiki>></nowiki> completed percent
-
+|<nowiki><</nowiki>int<nowiki>></nowiki> completed percent
+|-
 |progress.current_step
 |<nowiki><</nowiki>percentage<nowiki>></nowiki> name of current action ( one of "download", "unpack", "file copy", "update documents" )
 |}
