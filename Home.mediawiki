@@ -1,22 +1,4 @@
-__TOC__
-
-----
-
-Titelblatt
-
-----
-
-==
-Contents==
-
 ==DC Sync plugin functionality==
-
-{|border="0" cellspacing="0" cellpadding = "0" width="100%"
-|bgcolor = "#EEEEEE"|<font color="#800000"><nowiki><</nowiki>plugin </font><font color="#FF0000">name</font>=<font color="#0000FF">"DCSync" </font><font color="#FF0000">value</font>=<font color="#0000FF">"at.kju.phonegap.DCSync"</font><font color="#800000">/<nowiki>></nowiki></font><font color="#393318">
-
-|}
-
-</font>
 
 A phonegap plugin is to be implemented for Android and iOS Apps, which provides a database for local storage with  content sync features via REST.
 
