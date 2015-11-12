@@ -4,7 +4,7 @@
 calls resultCallback with <nowiki><</nowiki>date<nowiki>></nowiki> of last sync
 
 ===function getDocumentCount===
-<code>Syntax: getDocumentCount(String <font color="#6A3E3E">path, resultCallback </font>)</code>
+<code>Syntax: getDocumentCount(String path, resultCallback)</code>
 
 retrieves the number of documents in a given path
 
@@ -23,9 +23,9 @@ calls resultCallback  with <nowiki>{</nowiki> count: <nowiki><</nowiki>int<nowik
 ===function newDocument===
 <code>Syntax: newDocument( resultCallback )</code>
 
-<font color="#7F0055">'''returns a new unique (random) Content Id (cid) in the following format:'''</font>
+returns a new unique (random) Content Id (cid) in the following format:
 
-<font color="#808080">E621E1F8-C36C-495A-93FC-0C247A3E6E5F</font><font color="#414141">.</font>
+<code>E621E1F8-C36C-495A-93FC-0C247A3E6E5F</code>
 
 calls resultCallback with <nowiki><</nowiki>string<nowiki>></nowiki> cid
 
@@ -60,9 +60,8 @@ Saves a document to local storage,<br>creates  a new document or overwrites an e
 
 |}
 
-<font color="#6A3E3E">Note that this function does not automatically trigger a upload/sync.
+Note that this function does not automatically trigger a upload/sync.
 
-</font>
 
 ===function performSync===
 <code>Syntax: performSync()</code>
