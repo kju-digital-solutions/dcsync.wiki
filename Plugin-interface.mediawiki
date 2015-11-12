@@ -89,8 +89,8 @@ Marks a document as deleted
 
 triggers a sync
 
-===function initialize===
-<code>Syntax: initialize( options, resultCallback )</code>
+===function setSyncOptions ===
+<code>Syntax: setSyncOptions( options, resultCallback )</code>
 
 Options has the following fields:
 
@@ -107,6 +107,14 @@ Options has the following fields:
 |<nowiki><</nowiki>int<nowiki>></nowiki>  desired sync interval in minutes. <br>Default shall be daily (1440)
 
 |-
+|username
+|<nowiki><</nowiki>string<nowiki>></nowiki> username to authenticate Sanc calls
+
+|-
+|password
+|<nowiki><</nowiki>string<nowiki>></nowiki>  password to authenticate Sanc calls
+
+|-
 |insistOnBackground
 |<nowiki><</nowiki>bool<nowiki>></nowiki> if true, initialize shall fail, if permissions do not allow background fetching
 
@@ -120,9 +128,6 @@ Whenever documents / files in the specified paths change during sync, they will 
 
 Permissions shall be checked and requested, as necessary.
 
-onLoginRequired() : <nowiki>{</nowiki>username, password<nowiki>}</nowiki>
-
-Callback to provide the sync module with credentials, if no  valid access token is present.
 
 ===function searchDocuments===
 <code>Syntax: searchDocuments (path, options, callback)</code>
@@ -219,3 +224,11 @@ This event is called whenever a sync has fully completed.
 |progress.current_step
 |<nowiki><</nowiki>string<nowiki>></nowiki> name of current action ( one of "download", "unpack", "file copy", "update documents" )
 |}
+
+===event onLoginRequired===
+<code>Syntax: onLoginRequired() </code>
+
+Callback to provide the sync module with credentials, if no valid access token is present.
+Function must return username and password as an object: <code>{ username: <string>, password: <string> }</code>
+
+
