@@ -132,7 +132,7 @@ Permissions shall be checked and requested, as necessary.
 If credentials are not supplied in options or are not valid, the event onLoginRequired() will be fired expecting credentials to be returned.
 
 ===searchDocuments===
-<code>Syntax: searchDocuments (path, options, callback)</code>
+<code>Syntax: searchDocuments (path, options, resultCallback)</code>
 
 retrieves list of documents for a given path with filter options
 
@@ -162,7 +162,7 @@ retrieves list of documents for a given path with filter options
 |colspan = "2"|<nowiki><</nowiki>int<nowiki>></nowiki>restrict number of returned documents to n defaults to 100
 
 |-
-|callback
+|resultCallback
 |colspan = "2"|<nowiki><</nowiki>function( results: <nowiki><</nowiki>array of DCDocument<nowiki>></nowiki> )<nowiki>></nowiki> resulting callback function
 
 |}
@@ -235,5 +235,4 @@ This event is called whenever a sync has fully completed.
 
 Callback to provide the sync module with credentials, if no valid access token is present.
 Function must return username and password as an object: <code>{ username: <string>, password: <string> }</code>
-
 
