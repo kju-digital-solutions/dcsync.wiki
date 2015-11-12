@@ -138,7 +138,7 @@ sync.json Format:
 
 documents.json Format:
 
-This file contains a JSON array of type [DCDocument] like this:
+This file contains a JSON array of type [[DCDocument]] like this:
 
 <code>
 {<br/>[<br/>{<</nowiki>DCDocument<nowiki>>},
