@@ -18,6 +18,8 @@ The backend ("Datacollector") provides an interface ([[Datacollector API | Datac
 
 The plugin shall make use of a local database / storage like SQLite or lightweight document database/storage.
 
+The plugin interface is described [[Plugin interface|here]]
+
 ===Specialities===
 
 Upon first creation of the local datastructure, a random unique Device ID (called "duid")  shall be generated and stored persistently for later usage.
