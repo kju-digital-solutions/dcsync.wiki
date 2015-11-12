@@ -1,3 +1,4 @@
+__NOTOC__
 ==Table of Contents==
 
 # [[Plugin Specification]]
@@ -32,5 +33,4 @@ Documents, Files and databases are stored in
 The project will be open source using the Apache License 2.0.
 
 If other open source projects are used, the licenses must be reviewed together with kju.
-
 
