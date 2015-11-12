@@ -29,8 +29,8 @@ Documents, Files and databases are stored in
 
 <br>
 
-Licenses
 
+===Licenses===
 The project will be open source using the Apache License 2.0.
 
 If other open source projects are used, the licenses must be reviewed together with kju.
