@@ -107,7 +107,7 @@ It is long-living and shall be stored locally, but secure
 
 |-
 |'''Return'''
-|Gzip file 
+|Zip file 
 |See below
 
 |-
@@ -117,7 +117,7 @@ It is long-living and shall be stored locally, but secure
 
 |}
 
-Sync returns a GZipped File with the following structure:
+Sync returns a Zip File with the following structure:
 
 *sync.json
 *documents.json
