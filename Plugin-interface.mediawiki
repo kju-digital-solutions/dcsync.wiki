@@ -115,6 +115,10 @@ Options has the following fields:
 |password
 |<nowiki><</nowiki>string<nowiki>></nowiki>  password to authenticate Sync calls
 
+-
+|params
+|<nowiki><</nowiki>object<nowiki>></nowiki>  additional parameters to pass to sync
+
 |-
 |insistOnBackground
 |<nowiki><</nowiki>bool<nowiki>></nowiki> if true, initialize shall fail, if permissions do not allow background fetching
