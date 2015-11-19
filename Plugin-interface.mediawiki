@@ -115,7 +115,7 @@ Options has the following fields:
 |password
 |<nowiki><</nowiki>string<nowiki>></nowiki>  password to authenticate Sync calls
 
--
+|-
 |params
 |<nowiki><</nowiki>object<nowiki>></nowiki>  additional parameters to pass to sync
 
