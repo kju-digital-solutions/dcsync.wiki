@@ -146,17 +146,23 @@ If credentials are not supplied in options or are not valid, the event onLoginRe
 retrieves list of documents for a given path with filter options
 
 {|border="0" cellspacing="2" width="100%"
-|path
-|colspan = "2"|<nowiki><</nowiki>string<nowiki>></nowiki> Path to look for documents
+|document_filter
+|colspan = "2"|<nowiki><</nowiki>Array of object<nowiki>></nowiki> document field filters:
+|-
+|document_filter[].field
+|colspan = "2"|<nowiki><</nowiki>String<nowiki>></nowiki> name of document field
+|-
+|document_filter[].value
+|colspan = "2"|<nowiki><</nowiki>String<nowiki>></nowiki> search value of document field
+
 
 |-
 |options
 |colspan = "2"|<nowiki><</nowiki>object<nowiki>></nowiki> search options:
 
 |-
-|options.field
-|<nowiki><</nowiki>string<nowiki>></nowiki> json field to search for<br>options.searchValue
-|<nowiki><</nowiki>string<nowiki>></nowiki> text falue for json field
+|options.path
+|colspan = "2"|<nowiki><</nowiki>string<nowiki>></nowiki> Path to look for documents
 
 |-
 |options.exactMatch
