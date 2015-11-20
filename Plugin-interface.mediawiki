@@ -141,9 +141,9 @@ Permissions shall be checked and requested, as necessary.
 If credentials are not supplied in options or are not valid, the event onLoginRequired() will be fired expecting credentials to be returned.
 
 ===searchDocuments===
-<code>Syntax: searchDocuments (path, options, resultCallback)</code>
+<code>Syntax: searchDocuments (document_filter, options, resultCallback)</code>
 
-retrieves list of documents for a given path with filter options
+retrieves list of documents filtered by json field filters 
 
 {|border="0" cellspacing="2" width="100%"
 |document_filter
