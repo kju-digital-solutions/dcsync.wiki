@@ -7,8 +7,7 @@ calls resultCallback with <nowiki><</nowiki>object<nowiki>></nowiki> of last syn
 {|border="0" cellspacing="2" width="100%"
 |syncDate
 |<nowiki><</nowiki>long<nowiki>>  unix date of last sync date
-
-|}
+}
 
 ===getDocumentCount===
 <code>Syntax: getDocumentCount(String path, resultCallback)</code>
