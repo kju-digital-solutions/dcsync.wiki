@@ -41,7 +41,7 @@ returns a new unique (random) Content Id (cid) in the following format:
 calls resultCallback with <nowiki><</nowiki>string<nowiki>></nowiki> cid
 
 ===saveDocument===
-<code>Syntax: saveDocument (cid, path, document, files, upload, resultCallback )</code>
+<code>Syntax: saveDocument (cid, path, document, files, local, resultCallback )</code>
 
 Saves a document to local storage,<br>creates  a new document or overwrites an existing one (depending on cid )
 
@@ -62,8 +62,8 @@ Saves a document to local storage,<br>creates  a new document or overwrites an e
 |<nowiki><</nowiki>array of strings<nowiki>></nowiki> list of relative (to apps document root) paths to attached files. 
 
 |-
-|upload
-|<nowiki><</nowiki>bool<nowiki>></nowiki> true, if Document/Files shall be uploaded, otherwise Document is stored only locally. Defaults to false
+|local
+|<nowiki><</nowiki>bool<nowiki>></nowiki> true, if Document is stored only locally, false, if  Document/Files shall be uploaded
 
 |-
 |resultCallback 
