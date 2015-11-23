@@ -188,14 +188,14 @@ retrieves list of documents filtered by json field filters
 ===onSyncCompleted===
 This event is called whenever a sync has fully completed.
 
-<code>Syntax: onSyncCompleted(changes, schedule_triggered)</code>
+<code>Syntax: onSyncCompleted(data)</code>
 
 {|border="0" cellspacing="2" width="100%"
-|changes
+|data.changes
 |<nowiki><</nowiki>array<nowiki>></nowiki> of changedetails
 
 |-
-|changes<nowiki>[]</nowiki>.path
+|data.changes<nowiki>[]</nowiki>.path
 |<nowiki><</nowiki>string<nowiki>></nowiki> path selector of changeset or document/file<br>see initialize()
 
 |-
@@ -203,50 +203,45 @@ This event is called whenever a sync has fully completed.
 |<nowiki><</nowiki>boolean<nowiki>></nowiki> true, if content was added
 
 |-
-|changes<nowiki>[]</nowiki>.delete
+|data.changes<nowiki>[]</nowiki>.delete
 |<nowiki><</nowiki>boolean<nowiki>></nowiki> true, if content has been deleted
 
 |-
-|changes<nowiki>[]</nowiki>.change
+|data.changes<nowiki>[]</nowiki>.change
 |<nowiki><</nowiki>boolean<nowiki>></nowiki> true, if content has changed
 
 |-
-|schedule_triggered
+|data.schedule_triggered
 |<nowiki><</nowiki>boolean<nowiki>></nowiki> true, if sync was triggered by schedule / bg-fetch.
 
 |}
 
 ===onSyncFailed===
-This event is called whenever a sync has fully completed.
+This event is called whenever a sync has failed.
 
-<code>Syntax: onSyncFailed (errornumber, error)</code>
+<code>Syntax: onSyncFailed(data)</code>
 
 {|border="0" cellspacing="2" width="100%"
-|errornumber
+|data.errornumber
 |<nowiki><</nowiki>int<nowiki>></nowiki> number of error
 
 |-
-|error
+|data.error
 |<nowiki><</nowiki>string<nowiki>></nowiki> detailed error description
 
 |}
 
 
 ===onSyncProgress===
-This event is called whenever a sync has fully completed.
+This event is called whenever a sync has a progress update.
 
-<code>Syntax: onSyncProgress (progress)</code>
+<code>Syntax: onSyncProgress (data)</code>
 
 {|border="0" cellspacing="2" width="100%"
-|progress.percentage
+|data.percentage
 |<nowiki><</nowiki>int<nowiki>></nowiki> completed percent
 |-
-|progress.current_step
+|data.current_step
 |<nowiki><</nowiki>string<nowiki>></nowiki> name of current action ( one of "download", "unpack", "file copy", "update documents" )
 |}
 
-===onLoginRequired===
-<code>Syntax: onLoginRequired() </code>
-
-Callback to provide the sync module with credentials, if no valid access token is present.
-Function must return username and password as an object: <code>{ username: <string>, password: <string> }</code>
