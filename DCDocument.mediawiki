@@ -25,12 +25,16 @@ A DCDocument has the following fields:
 |<nowiki><</nowiki>string<nowiki>></nowiki> Device ID of Creator
 
 |-
+|creator_user 
+|<nowiki><</nowiki>string<nowiki>></nowiki> Username of last Modifier
+
+|-
 |modified_duid
 |<nowiki><</nowiki>string<nowiki>></nowiki> Device ID of last modification
 
 |-
 |modified_user 
-|<nowiki><</nowiki>string<nowiki>></nowiki> User id of last Modifier
+|<nowiki><</nowiki>string<nowiki>></nowiki> Username  of last Modifier
 
 |-
 |modified_date
