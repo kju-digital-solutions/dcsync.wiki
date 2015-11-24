@@ -147,14 +147,7 @@ retrieves list of documents filtered by json field filters
 
 {|border="0" cellspacing="2" width="100%"
 |document_filter
-|colspan = "2"|<nowiki><</nowiki>Array of object<nowiki>></nowiki> document field filters:
-|-
-|document_filter[].field
-|colspan = "2"|<nowiki><</nowiki>String<nowiki>></nowiki> name of document field
-|-
-|document_filter[].value
-|colspan = "2"|<nowiki><</nowiki>String<nowiki>></nowiki> search value of document field
-
+|colspan = "2"|<nowiki><</nowiki>object<nowiki>></nowiki> document field filters (query by example)
 
 |-
 |options
