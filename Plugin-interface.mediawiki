@@ -185,7 +185,7 @@ receives a json object with an "eventType" parameter.
 ===sync_completed===
 This event is called whenever a sync has fully completed.
 
-<code>Syntax: on.("sync_completed", callback(data))</code>
+<code>Syntax: on("sync_completed", callback(data))</code>
 
 {|border="0" cellspacing="2" width="100%"
 |data.changes
@@ -216,7 +216,7 @@ This event is called whenever a sync has fully completed.
 ===sync_failed===
 This event is called whenever a sync has failed.
 
-<code>Syntax: on.("sync_failed", callback(data))</code>
+<code>Syntax: on("sync_failed", callback(data))</code>
 
 {|border="0" cellspacing="2" width="100%"
 |data.errornumber
@@ -232,7 +232,7 @@ This event is called whenever a sync has failed.
 ===sync_progress===
 This event is called whenever a sync has a progress update.
 
-<code>Syntax: on.("sync_progress", callback(data))</code>
+<code>Syntax: on("sync_progress", callback(data))</code>
 
 {|border="0" cellspacing="2" width="100%"
 |data.percentage
