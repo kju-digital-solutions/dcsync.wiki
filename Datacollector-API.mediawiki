@@ -18,7 +18,7 @@
 |-
 |&nbsp;
 |p
-|Password
+|Password, (that is: a Base64 encoded SHA-256 Hash of the password)
 
 |-
 |&nbsp;
