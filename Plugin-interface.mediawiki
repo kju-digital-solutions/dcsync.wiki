@@ -178,10 +178,14 @@ retrieves list of documents filtered by json field filters
 
 =Events=
 
-===onSyncCompleted===
+Implementation Note:
+The events are bound via cordova.exex("registerCallback",..) and the resulting callback 
+receives a json object with an "eventType" parameter.
+
+===sync_completed===
 This event is called whenever a sync has fully completed.
 
-<code>Syntax: onSyncCompleted(data)</code>
+<code>Syntax: on.("sync_completed", callback(data))</code>
 
 {|border="0" cellspacing="2" width="100%"
 |data.changes
@@ -209,10 +213,10 @@ This event is called whenever a sync has fully completed.
 
 |}
 
-===onSyncFailed===
+===sync_failed===
 This event is called whenever a sync has failed.
 
-<code>Syntax: onSyncFailed(data)</code>
+<code>Syntax: on.("sync_failed", callback(data))</code>
 
 {|border="0" cellspacing="2" width="100%"
 |data.errornumber
@@ -225,10 +229,10 @@ This event is called whenever a sync has failed.
 |}
 
 
-===onSyncProgress===
+===sync_progress===
 This event is called whenever a sync has a progress update.
 
-<code>Syntax: onSyncProgress (data)</code>
+<code>Syntax: on.("sync_progress", callback(data))</code>
 
 {|border="0" cellspacing="2" width="100%"
 |data.percentage
