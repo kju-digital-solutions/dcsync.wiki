@@ -82,7 +82,7 @@ It is long-living and shall be stored locally, but secure
 
 |-
 |&nbsp;
-|params
+|extra_params
 |Additional params to restrict/select synced content. (see initialize Method)
 
 |-
