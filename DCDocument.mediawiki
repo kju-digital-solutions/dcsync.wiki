@@ -18,7 +18,7 @@ A DCDocument has the following fields:
 
 |-
 |creation_date
-|<nowiki><</nowiki>long, unix time <nowiki>></nowiki> Date of first creation of this form entry
+|<nowiki><</nowiki>long, unix/js time <nowiki>></nowiki> Date of first creation of this form entry
 
 |-
 |creator_duid
@@ -38,11 +38,11 @@ A DCDocument has the following fields:
 
 |-
 |modified_date
-|<nowiki><</nowiki>long, unix time<nowiki>></nowiki> Date of last document modification by end user
+|<nowiki><</nowiki>long, unix/js time<nowiki>></nowiki> Date of last document modification by end user
 
 |-
 |server_modified 
-|<nowiki><</nowiki>long, unix time<nowiki>></nowiki> Date of last server known document modification
+|<nowiki><</nowiki>long, unix/js time<nowiki>></nowiki> Date of last server known document modification
 
 |-
 |deleted 
@@ -53,3 +53,5 @@ A DCDocument has the following fields:
 |<nowiki><</nowiki>bool<nowiki>></nowiki>true, if file content will not be synced to client
 
 |}
+
+Times noted as unix times are elapsed miliseconds since 1970-01-01 GMT Time.
