@@ -18,7 +18,7 @@ A DCDocument has the following fields:
 
 |-
 |creation_date
-|<nowiki><</nowiki>long, unix time<nowiki>></nowiki> Date of first creation of this form entry
+|<nowiki><</nowiki>long, unix time <nowiki>></nowiki> Date of first creation of this form entry
 
 |-
 |creator_duid
