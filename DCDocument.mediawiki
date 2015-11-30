@@ -6,7 +6,7 @@ A DCDocument has the following fields:
 
 |-
 |files 
-|<nowiki><</nowiki>string<nowiki>></nowiki> comma separated list of relative filenames/paths associated with this document
+|<nowiki><</nowiki>array of string<nowiki>></nowiki> array of relative filenames/paths associated with this document
 
 |-
 |path 
