@@ -93,7 +93,7 @@ It is long-living and shall be stored locally, but secure
 |-
 |&nbsp;
 |file_1 …file_n
-|Payload of files (numbered in same order as documents and their files field )
+|Payload of files (numbered in same order as documents and their files field ). No Files shall be transmitted for uploaded documents that have the "deleted" flag set.
 
 |-
 |&nbsp;
