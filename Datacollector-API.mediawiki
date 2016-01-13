@@ -143,14 +143,6 @@ Sync returns a Zip File with the following structure:
 |<nowiki><</nowiki>int<nowiki>></nowiki> number of batches the response will be split into (including current response batch)
 
 |-
-|sync_completed
-|<nowiki><</nowiki>bool<nowiki>></nowiki> if false, subsequent requests shall be made from client including the syncTimestamp Value from above.
-
-|-
-|sync_completed
-|<nowiki><</nowiki>bool<nowiki>></nowiki> if false, subsequent requests shall be made from client including the syncTimestamp Value from above.
-
-|-
 |documents_total
 |<nowiki><</nowiki>long<nowiki>></nowiki> number of json documents in whole sync (all batches)
 
