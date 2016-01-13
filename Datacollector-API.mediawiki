@@ -138,6 +138,34 @@ Sync returns a Zip File with the following structure:
 |sync_completed
 |<nowiki><</nowiki>bool<nowiki>></nowiki> if false, subsequent requests shall be made from client including the syncTimestamp Value from above.
 
+|-
+|sync_batches
+|<nowiki><</nowiki>int<nowiki>></nowiki> number of batches the response will be split into (including current response batch)
+
+|-
+|sync_completed
+|<nowiki><</nowiki>bool<nowiki>></nowiki> if false, subsequent requests shall be made from client including the syncTimestamp Value from above.
+
+|-
+|sync_completed
+|<nowiki><</nowiki>bool<nowiki>></nowiki> if false, subsequent requests shall be made from client including the syncTimestamp Value from above.
+
+|-
+|documents_total
+|<nowiki><</nowiki>long<nowiki>></nowiki> number of json documents in whole sync (all batches)
+
+|-
+|bytes_total
+|<nowiki><</nowiki>long<nowiki>></nowiki>  number of file bytes in whole sync (all batches)
+
+|-
+|bytes_total
+|<nowiki><</nowiki>long<nowiki>></nowiki>  number of files in whole sync (all batches)
+
+|-
+|filebytes
+|<nowiki><</nowiki>long<nowiki>></nowiki>  number of files contained in current batch
+
 |}
 
 ====documents.json Format====
