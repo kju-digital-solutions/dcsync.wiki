@@ -151,7 +151,7 @@ Sync returns a Zip File with the following structure:
 |<nowiki><</nowiki>long<nowiki>></nowiki>  number of file bytes in whole sync (all batches)
 
 |-
-|bytes_total
+|files_total
 |<nowiki><</nowiki>long<nowiki>></nowiki>  number of files in whole sync (all batches)
 
 |-
